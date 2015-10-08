@@ -1,6 +1,6 @@
 ## Windows
 
-```json
+```javascript
 {
     "menu_name": "World",
     "menu_items": 
@@ -8,10 +8,11 @@
             {
                 "script": "${PREFIX}/some command.exe",
                 "scriptargument": "string of args",
+                // The following options can be applied to any shortcut type:
                 "workdir": "${PREFIX}",
                 "icon": "${MENU_DIR}/app.ico",
-                "desktop": true,
-                "quicklaunch": true
+                "desktop": true,  // Also create desktop shortcut
+                "quicklaunch": true  // Also create "Quick Launch" bar shortcut
             },
             {
                 "pywscript": "${PYTHON_SCRIPTS}/helloworld_ui-script.py"
@@ -29,8 +30,8 @@
 Available variables include
 
  - `${PREFIX}`: Python environment prefix
- - `${PYTHON_SCRIPTS}`: Scripts folder in Python environment
- - `${MENU_DIR}`: Folder with menu config files
+ - `${PYTHON_SCRIPTS}`: Scripts folder in Python environment, `${PREFIX}/Scripts`
+ - `${MENU_DIR}`: Folder for menu config and icon files, `${PREFIX}/Menu`
  - `${PERSONALDIR}`: Not sure
  - `${USERPROFILE}`: User's home folder
 
