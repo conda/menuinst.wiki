@@ -3,12 +3,13 @@
 ```javascript
 {
     "menu_name": "World",
-    "menu_items": 
+    "menu_items":
         [
             {
                 "script": "${PREFIX}/some command.exe",
                 "scriptargument": "string of args",
                 // The following options can be applied to any shortcut type:
+                "name": "Hello World",
                 "workdir": "${PREFIX}",
                 "icon": "${MENU_DIR}/app.ico",
                 "desktop": true,  // Also create desktop shortcut
@@ -27,7 +28,7 @@
 }
 ```
 
-Available variables include
+Available variables include:
 
  - `${PREFIX}`: Python environment prefix
  - `${PYTHON_SCRIPTS}`: Scripts folder in Python environment, `${PREFIX}/Scripts`
@@ -40,7 +41,7 @@ Available variables include
 ```javascript
 {
     "menu_name": "World",
-    "menu_items": 
+    "menu_items":
         [
             {
                 "cmd": ["/usr/bin/helloworld", "arg1", "..", "argn"],
@@ -60,8 +61,28 @@ Available variables include
         ]
 }
 ```
+
 There don't seem to be any variables available. So how does one make shortcuts for entry points in a particular environment/prefix?
 
 ## OSX
 
-TODO
+```json
+{
+    "menu_name": "World",
+    "menu_items":
+        [
+            {
+                "cmd": "${BIN_DIR}/helloworld",
+                "name": "Hello World",
+                "icns": "${MENU_DIR}/app.icns"
+            },
+        ]
+}
+```
+
+Available variables include:
+
+ - `${BIN_DIR}`: {prefix}/bin
+ - `${MENU_DIR}`: {prefix}/Menu
+
+Note that `${PREFIX}` is not available! You would have to do `${BIN_DIR}/..`.
