@@ -37,30 +37,30 @@ Available variables include
 
 ## Linux
 
-```json
+```javascript
 {
     "menu_name": "World",
     "menu_items": 
         [
             {
-                "id":,
+                "cmd": ["/usr/bin/helloworld", "arg1", "..", "argn"],
+                // The following options can be applied to any shortcut type:
+                "id": "id1",  // For shortcut file name, becomes "World_id1"
                 "name": "Hello World",
-                "cmd": ["/usr/bin/helloworld", "arg1", "..", "argn"]
+                "comment": "Hello World application",
+                "terminal": true,
+                "icon": "path/to/icon"
             },
             {
-                "id":,
-                "name": "Hello World",
                 "cmd": ["{{FILEBROWSER}}", "~/HelloWorld.txt"]
             },
             {
-                "id":,
-                "name": "Hello World",
                 "cmd": ["{{WEBBROWSER}}", "https://hello.com"]
             },
         ]
 }
 ```
-It seems that the Linux version is lacking some features compared with the Windows version. There don't seem to be any variables available. So how does one make shortcuts for entry points in a particular environment/prefix?
+There don't seem to be any variables available. So how does one make shortcuts for entry points in a particular environment/prefix?
 
 ## OSX
 
