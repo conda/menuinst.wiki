@@ -3,7 +3,7 @@ Use the build scripts in the conda recipe to copy the json menu files into the `
 Example `bld.bat`:
 
 ```bat
-mkdir %PREFIX%\Menu
+if not exist %PREFIX%\Menu mkdir %PREFIX%\Menu
 copy %RECIPE_DIR%\menu-windows.json %PREFIX%\Menu
 copy %RECIPE_DIR%\app.ico %PREFIX%\Menu
 python setup.py install
@@ -14,7 +14,7 @@ Example `build.sh`
 
 ```shell
 #!/bin/bash
-mkdir %PREFIX%/Menu
+mkdir -p %PREFIX%/Menu
 cp %RECIPE_DIR%/menu-linux.json %PREFIX%/Menu
 cp %RECIPE_DIR%/app.ico %PREFIX%/Menu
 $PYTHON setup.py install || exit 1
