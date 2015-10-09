@@ -37,7 +37,30 @@ Available variables include
 
 ## Linux
 
-TODO
+```json
+{
+    "menu_name": "World",
+    "menu_items": 
+        [
+            {
+                "id":,
+                "name": "Hello World",
+                "cmd": ["/usr/bin/helloworld", "arg1", "..", "argn"]
+            },
+            {
+                "id":,
+                "name": "Hello World",
+                "cmd": ["{{FILEBROWSER}}", "~/HelloWorld.txt"]
+            },
+            {
+                "id":,
+                "name": "Hello World",
+                "cmd": ["{{WEBBROWSER}}", "https://hello.com"]
+            },
+        ]
+}
+```
+It seems that the Linux version is lacking some features compared with the Windows version. There don't seem to be any variables available. So how does one make shortcuts for entry points in a particular environment/prefix?
 
 ## OSX
 
