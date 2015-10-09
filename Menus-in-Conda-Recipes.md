@@ -1,4 +1,4 @@
-`conda install` installs all menus and shortcuts by processing any menu json file in `%PREFIX%/Menu`. Use the build scripts in the conda recipe to copy the json files into the menu when using `conda build`.
+Use the build scripts in the conda recipe to copy the json menu files into the `%PREFIX%/Menu` folder when building conda packages using `conda build`.
 
 Example `bld.bat`:
 
