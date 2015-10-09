@@ -20,4 +20,4 @@ cp %RECIPE_DIR%/app.ico %PREFIX%/Menu
 $PYTHON setup.py install || exit 1
 ```
 
-Presumably, the `build.sh` script also needs to handle OSX menus which needs a different json file?
+Presumably, the `build.sh` script also needs to handle OSX menus which needs a different json file? Would you test for say `%OSX_ARCH%`?
