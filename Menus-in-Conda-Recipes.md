@@ -16,7 +16,7 @@ Example `build.sh`
 #!/bin/bash
 mkdir -p %PREFIX%/Menu
 cp %RECIPE_DIR%/menu-linux.json %PREFIX%/Menu
-cp %RECIPE_DIR%/app.ico %PREFIX%/Menu
+cp %RECIPE_DIR%/app.svg %PREFIX%/Menu
 $PYTHON setup.py install || exit 1
 ```
 
