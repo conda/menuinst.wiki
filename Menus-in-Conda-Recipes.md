@@ -16,7 +16,7 @@ Example `build.sh`
 ```shell
 #!/bin/bash
 mkdir -p $PREFIX/Menu
-if [ -z "$OSX_ARCH"]
+if [[ $OSX_ARCH && ${OSX_ARCH-x} ]]
 then
     cp $RECIPE_DIR/menu-osx.json $PREFIX/Menu
     cp $RECIPE_DIR/app.icns $PREFIX/Menu
