@@ -6,6 +6,7 @@ Example `bld.bat`:
 if not exist %PREFIX%\Menu mkdir %PREFIX%\Menu
 copy %RECIPE_DIR%\menu-windows.json %PREFIX%\Menu
 copy %RECIPE_DIR%\app.ico %PREFIX%\Menu
+
 python setup.py install
 if errorlevel 1 exit 1
 ```
@@ -17,6 +18,7 @@ Example `build.sh`
 mkdir -p $PREFIX/Menu
 cp $RECIPE_DIR/menu-linux.json $PREFIX/Menu
 cp $RECIPE_DIR/app.svg $PREFIX/Menu
+
 $PYTHON setup.py install || exit 1
 ```
 
