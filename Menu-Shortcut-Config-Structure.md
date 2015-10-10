@@ -57,7 +57,7 @@ Available variables include:
             },
             {
                 "cmd": ["{{WEBBROWSER}}", "https://hello.com"]
-            },
+            }
         ]
 }
 ```
@@ -75,7 +75,7 @@ There don't seem to be any variables available. So how does one make shortcuts f
                 "cmd": "${BIN_DIR}/helloworld",
                 "name": "Hello World",
                 "icns": "${MENU_DIR}/app.icns"
-            },
+            }
         ]
 }
 ```
