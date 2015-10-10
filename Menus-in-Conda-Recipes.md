@@ -25,7 +25,7 @@ else
     cp "$RECIPE_DIR/app.svg $PREFIX/Menu"
 fi
 
-$PYTHON setup.py install || exit 1
+"$PYTHON" setup.py install || exit 1
 ```
 
 TODO: Test that `build.sh` actually works!
