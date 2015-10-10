@@ -11,7 +11,7 @@ copy "%RECIPE_DIR%\app.ico" "%PREFIX%\Menu"
 if errorlevel 1 exit 1
 ```
 
-Example `build.sh`
+Example `build.sh`:
 
 ```shell
 #!/bin/bash
