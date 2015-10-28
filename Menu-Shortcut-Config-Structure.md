@@ -23,6 +23,10 @@
             },
             {
                 "webbrowser": "https://hello.com"
+            },
+            {
+                "system": "path to executable.  Activate will not be run before-hand."
+                "scriptargument: ["list", "of", "arguments"]
             }
         ]
 }
@@ -31,10 +35,14 @@
 Available variables include:
 
  - `${PREFIX}`: Python environment prefix
+ - `${ROOT_PREFIX}`: Python environment prefix of root (conda or otherwise) installation
  - `${PYTHON_SCRIPTS}`: Scripts folder in Python environment, `${PREFIX}/Scripts`
  - `${MENU_DIR}`: Folder for menu config and icon files, `${PREFIX}/Menu`
  - `${PERSONALDIR}`: Not sure
  - `${USERPROFILE}`: User's home folder
+ - `${ENVNAME}`: The environment in which this shortcut lives.
+ - `${PY_VER}`: The Python major version only.  This is taken from the root prefix.  Used generally for placing shortcuts under a menu of a parent installation.
+ - `${PLATFORM}`: one of (32-bit) or (64-bit).  This is taken from the root prefix.  Used generally for placing shortcuts under a menu of a parent installation.
 
 ## Linux
 
