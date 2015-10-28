@@ -26,7 +26,7 @@
             },
             {
                 "system": "path to executable.  Activate will not be run before-hand.",
-                "scriptargument: ["list", "of", "arguments"]
+                "scriptargument": ["list", "of", "arguments"]
             }
         ]
 }
