@@ -25,7 +25,7 @@
                 "webbrowser": "https://hello.com"
             },
             {
-                "system": "path to executable.  Activate will not be run before-hand."
+                "system": "path to executable.  Activate will not be run before-hand.",
                 "scriptargument: ["list", "of", "arguments"]
             }
         ]
