@@ -6,8 +6,8 @@
     "menu_items":
         [
             {
-                "script": "${PREFIX}/some command.exe",
-                "scriptargument": "string of args",
+                "script": "${PREFIX}/some_command.exe",
+                "scriptarguments": ["list", "of", "arguments"],
                 // The following options can be applied to any shortcut type:
                 "name": "Hello World",
                 "workdir": "${PREFIX}",
@@ -25,8 +25,8 @@
                 "webbrowser": "https://hello.com"
             },
             {
-                "system": "path to executable.  Activate will not be run before-hand.",
-                "scriptargument": ["list", "of", "arguments"]
+                "system": "path to executable.  No environment modification is done.",
+                "scriptarguments": ["list", "of", "arguments"]
             }
         ]
 }
