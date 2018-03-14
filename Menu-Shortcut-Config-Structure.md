@@ -40,7 +40,7 @@ Available variables include:
  - `${MENU_DIR}`: Folder for menu config and icon files, `${PREFIX}/Menu`
  - `${PERSONALDIR}`: Not sure
  - `${USERPROFILE}`: User's home folder
- - `${ENVNAME}`: The environment in which this shortcut lives.
+ - `${ENV_NAME}`: The environment in which this shortcut lives.
  - `${PY_VER}`: The Python major version only.  This is taken from the root prefix.  Used generally for placing shortcuts under a menu of a parent installation.
  - `${PLATFORM}`: one of (32-bit) or (64-bit).  This is taken from the root prefix.  Used generally for placing shortcuts under a menu of a parent installation.
 
