@@ -41,6 +41,7 @@ Available variables include:
  - `${PERSONALDIR}`: Not sure
  - `${USERPROFILE}`: User's home folder
  - `${ENV_NAME}`: The environment in which this shortcut lives.
+ - `${DISTRIBUTION_NAME}`: The name of the folder of the root prefix, for example "Miniconda" if distribution installed at "C:\Users\Miniconda".
  - `${PY_VER}`: The Python major version only.  This is taken from the root prefix.  Used generally for placing shortcuts under a menu of a parent installation.
  - `${PLATFORM}`: one of (32-bit) or (64-bit).  This is taken from the root prefix.  Used generally for placing shortcuts under a menu of a parent installation.
 
