@@ -1,3 +1,7 @@
+> NOTE: 
+>
+> This wiki is not maintained anymore and its content is out of date. Please check the latest documentation at https://conda.github.io/menuinst/
+
 Use the build scripts in the conda recipe to copy the json menu files into the `%PREFIX%/Menu` folder when building conda packages using `conda build`.
 
 Example `bld.bat`:
