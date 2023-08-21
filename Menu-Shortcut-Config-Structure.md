@@ -1,3 +1,7 @@
+> NOTE: 
+>
+> This wiki is not maintained anymore and its content is out of date. Please check the latest documentation at https://conda.github.io/menuinst/
+
 ## Windows
 
 ```javascript
